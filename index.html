@@ -25,18 +25,22 @@ header .c a{padding:9px 0;font-weight:600}header img{height:min(72vh,620px);obje
 </style>
 <header><div class="w"><div class="t"><h1>Martin Horowitz</h1><p>Mechanical engineering student at Loyola University Maryland, graduating May 2027. I design and build 3D printers and other motion systems.</p>
 <div class="c"><a href="mailto:mjhorowitz1@loyola.edu">mjhorowitz1@loyola.edu</a><a href="https://www.linkedin.com/in/martin-horowitz-9829213b5">LinkedIn</a></div></div>
-<img src="polar-toolhead.jpg" alt="Five-axis printer toolhead above a round textured build plate, with yellow filament feeding in"></div></header>
+<figure class="hero"><img src="polar-toolhead.jpg" alt="Version 1 of the five-axis printer: toolhead above a round textured build plate, with yellow filament feeding in"><figcaption>Five-axis printer, version 1</figcaption></figure></div></header>
 <main>
 <style>
 .two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:start}
 .ax{display:grid;gap:0;margin:26px 0 0;border-top:1px solid var(--line);max-width:62ch}.ax div{display:grid;grid-template-columns:72px minmax(0,1fr);padding:9px 0;border-bottom:1px solid var(--line)}.ax dt{font-weight:600}.ax dd{margin:0}
+.next{margin-top:clamp(36px,5vw,64px)}.hero{position:relative}.hero figcaption{position:absolute;left:0;bottom:0;background:#11202c;color:#fff;padding:5px 12px}
 @media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="polar"><div class="w two"><div><h2>Five-axis polar 3D printer</h2><span class="st">In development, version 2</span>
+<section id="polar"><div class="w two"><div><h2>Five-axis polar 3D printer</h2><span class="st">Version 1 assembled, version 2 in development</span>
 <p>An FDM printer that combines a rotating bed with a tilting toolhead, so it can deposit material along more than one direction.</p>
 <dl class="ax"><div><dt>R</dt><dd>Radial travel</dd></div><div><dt>θ</dt><dd>Build plate rotation</dd></div><div><dt>Z</dt><dd>Vertical travel</dd></div><div><dt>Tilt</dt><dd>Angled toolhead</dd></div><div><dt>Lateral</dt><dd>Build platform translation</dd></div></dl>
-<ul><li>Modeled in SolidWorks: motion transmission, belt reductions, linear guides, bearing supports and toolhead integration.</li><li>Design targets are 100 mm/s print speed and 8,000 mm/s² acceleration. These haven't been validated on the machine yet.</li></ul></div>
-<figure><img src="polar-frame.jpg" alt="Five-axis printer frame with vertical column, horizontal arm, round build plate and touchscreen"><figcaption>The frame during assembly, before the toolhead went on.</figcaption></figure></div></section>
+<ul><li>Modeled in SolidWorks: motion transmission, belt reductions, linear guides, bearing supports and toolhead integration.</li><li>Design targets are 100 mm/s print speed and 8,000 mm/s² acceleration. These haven't been validated on a machine yet.</li></ul></div>
+<figure><img src="polar-v2.jpg" width="1020" height="1400" alt="CAD render of version 2: black rectangular base with green corners, round build plate, vertical column and tilting toolhead on a horizontal arm"><figcaption>Version 2, CAD render.</figcaption></figure></div>
+<div class="w two next"><div><h3 class="v2">What changes in version 2</h3>
+<ul><li>A closed rectangular base with a flat deck replaces the open, angled frame.</li><li>The two motors that rotate and slide the bed are fixed to the frame and share one belt. In version 1 they ride on the moving stage.</li><li>The Z tower sits in a larger two-part base with adjustment screws for squaring it.</li></ul></div>
+<figure><img src="polar-frame.jpg" alt="Version 1 frame with vertical column, horizontal arm, round build plate and touchscreen"><figcaption>Version 1 during assembly, without its toolhead.</figcaption></figure></div></section>
 <style>#corexy{background:var(--blue);color:#fff}#corexy figcaption{color:#d5e3ee}#corexy .two{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}@media(max-width:680px){#corexy .two{grid-template-columns:minmax(0,1fr)}}</style>
 <section id="corexy"><div class="w two"><div><h2>CoreXY printer build</h2><span class="st">In progress</span><p>A CoreXY motion system on a Creality frame, with a belt-driven gantry running on linear rails.</p>
 <ul><li>BTT EBB36 control board at the toolhead.</li><li>Trianglelab M8 inductive probe.</li></ul></div>
